@@ -5,7 +5,7 @@ export default function TodoItem({ todo, onToggle, onDelete }) {
         {todo.completed && '✓'}
       </button>
       <span className="todo-text">{todo.text}</span>
-      <button className="btn-delete" onClick={() => onDelete(todo.id)}>✕</button>
+      <button className="btn-delete" onClick={() => onDelete(todo.id)}>Delete</button>
     </li>
   )
 }
